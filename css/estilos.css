@@ -10,6 +10,8 @@ body {
     background: linear-gradient(180deg, #eef2ff 0%, #e0e7ff 100%);
     color: #1e293b;
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* === HEADER / HERO === */
@@ -24,6 +26,11 @@ body {
 .hero h1 {
     font-size: 32px;
     margin-bottom: 8px;
+     transition: transform 0.3s ease;
+}
+
+header:hover h1 {
+    transform: scale(1.03);
 }
 
 .hero p {
@@ -39,6 +46,11 @@ body {
 .contenedor {
     width: min(1100px, 92%);
     margin: 30px auto;
+        flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* Espacio entre las tarjetas */
 }
 
 /* === GRIDS === */
