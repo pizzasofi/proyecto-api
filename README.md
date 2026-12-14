@@ -1,21 +1,40 @@
-# Proyecto Clase 07
+# Proyecto API - Consumo de Servicios Web con PHP
 
-Proyecto desarrollado durante el Técnico en Programación de Software del SENA.
+## Descripción
+Aplicación web desarrollada durante el Técnico en Programación de Software para practicar la integración y el consumo de servicios externos mediante PHP, HTML, CSS y JavaScript.
 
 ## Objetivo
-Demostrar el uso de prácticas de control de versiones con Git y GitHub mediante el desarrollo de una aplicación web modular en PHP que incluye funcionalidades como la gestión de usuarios, estilos CSS dinámicos y módulos de consulta de clima y recetas.
+Demostrar cómo consultar datos en tiempo real desde APIs REST externas, procesarlos en el servidor con PHP y presentarlos de forma clara al usuario, manejando validaciones y posibles errores de conexión.
 
 ## Tecnologías
 - HTML
 - CSS
-- PHP (aplicado en backend y lógica del servidor)
-- Git y GitHub
+- JavaScript
+- PHP
+- API REST / API externa
+- Git
+- GitHub
 
-## Cómo ejecutar
-1. Clonar el repositorio o descargar los archivos del proyecto.
-2. Mover la carpeta del proyecto a la ruta raíz de tu servidor local (por ejemplo, `htdocs` en XAMPP o `www` en WampServer).
-3. Iniciar los servicios de Apache desde el panel de control del servidor local.
-4. Abrir el navegador web e ingresar a la dirección URL: `http://localhost/clase07/index.php`.
+## Funcionalidades
+- Consultar información dinámica (clima, recetas y productos) desde APIs externas.
+- Mostrar resultados estructurados en la interfaz web.
+- Validar datos ingresados antes de realizar peticiones.
+- Manejar errores de respuesta o conexión de forma controlada.
+
+## Estructura
+- `index.php`: Página principal y navegación entre módulos.
+- `clima.php`, `recetas.php`, `productos.php`: Vistas encargadas de consultar y mostrar cada API.
+- `api/`: Lógica y endpoints internos para procesar las solicitudes.
+- `css/`: Hojas de estilo para el diseño visual de la aplicación.
+
+## Ejecución
+1. Clonar el repositorio.
+2. Abrirlo en Visual Studio Code.
+3. Si usa PHP, ubicarlo en `htdocs` (XAMPP) o equivalente.
+4. Iniciar el servidor Apache.
+5. Abrir la aplicación desde el navegador en `http://localhost/clase07/`.
 
 ## Autor
 Sofia Jimenez Aguilera· Ficha 3538620
+Técnico en Programación de Software - SENA
+
