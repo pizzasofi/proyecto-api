@@ -1,4 +1,5 @@
 <?php
+//funciones de archivo funciones.php
 function consumirApiGet($url) {
     $ch = curl_init();
     curl_setopt($ch, CURLOPT_URL, $url);
@@ -26,4 +27,3 @@ function consumirApiGet($url) {
     ];
 }
 ?>
-//funciones de archivo funciones.php
